@@ -1,5 +1,5 @@
 # 💫 About Me:
-Intern at Future Interns | Cloud & Al Enthusiast | <br><br>Attending SRMIST, Kattankulathur, Chennai ,Tamil Nadu<br><br>->2nd year CSE AIML 
+Cloud & Al Enthusiast | <br><br>Attending SRMIST, Kattankulathur, Chennai ,Tamil Nadu<br><br>->2nd year CSE AIML 
 
 
 ## 🌐 Socials:
